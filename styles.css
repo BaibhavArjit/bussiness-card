@@ -1,0 +1,25 @@
+body {
+    margin: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+.mrb {
+    width: 150px;
+}
+
+.card {
+    margin: 40px auto;
+    color: #2b2839;
+    background: #ddebf8;
+    text-align: center;
+    width: 400px;
+    border: 1px dotted blue; 
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 7px solid #d8cefe;
+}
+
+.blue-border{
+    border: 1px dotted blue; 
+}
